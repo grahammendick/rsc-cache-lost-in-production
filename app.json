@@ -34,7 +34,8 @@
           "origin": "http://localhost:8081"
         }
       ],
-      "./withCleartextTraffic"
+      "./withCleartextTraffic",
+      "expo-status-bar"
     ]
   }
 }
